@@ -1,5 +1,5 @@
 # Indian_Railway_Stations
-This repository contains a JSON File of all Railway Stations in India. The JSON list contains the details for 8,930 stations accross India as per 2023.
+This repository contains a JSON File of all Railway Stations in India. The JSON list contains the details for 8,930 stations accross India as per year 2023.
 
 The JSON file has the following fields:
 
